@@ -66,9 +66,21 @@ button {
     height: 30px;
     background-color: #f1c21a;
     color: rgb(35, 66, 41);
-    ;
     font-size: 1.1rem;
     font-weight: bold;
     border-radius: 5px;
     border: 0px;
+}
+
+@media (max-width: 470px){
+    form{
+        background-color: transparent;
+    }
+    #interatividade {
+    gap: 20px;
+}
+    img{
+        width: 70vw;
+    };
+    
 }
